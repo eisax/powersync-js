@@ -14,8 +14,8 @@
     "sync": "npx cap sync",
     "ios": "pnpm build && pnpm sync && npx cap run ios",
     "android": "pnpm build && pnpm sync && npx cap run android",
-    "start": "vite",
-    "build": "vite build",
+    "start": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

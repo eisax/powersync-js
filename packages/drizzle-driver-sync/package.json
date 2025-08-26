@@ -34,8 +34,8 @@
   },
   "homepage": "https://docs.powersync.com",
   "scripts": {
-    "build": "tsc -b && rollup --config",
-    "build:prod": "tsc -b --sourceMap false && rollup --config --sourceMap=false",
+    "build": "node init && tsc -b && rollup --config",
+    "build:prod": "node init && tsc -b --sourceMap false && rollup --config --sourceMap=false",
     "clean": "rm -rf lib dist tsconfig.tsbuildinfo",
     "watch": "tsc --build -w",
     "test": "vitest",
