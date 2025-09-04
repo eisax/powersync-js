@@ -13,8 +13,8 @@
     "lib"
   ],
   "scripts": {
-    "build": "tsc -b",
-    "build:prod": "tsc -b --sourceMap false",
+    "build": "node init && tsc -b",
+    "build:prod": "node init && tsc -b --sourceMap false",
     "clean": "rm -rf lib tsconfig.tsbuildinfo",
     "watch": "tsc -b -w",
     "test": "vitest",

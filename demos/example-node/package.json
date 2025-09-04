@@ -5,9 +5,9 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "tsc -b",
+    "build": "node init && tsc -b",
     "watch": "tsc -b -w",
-    "start": "node --import ./register.mjs src/main.ts"
+    "start": "node init && node --import ./register.mjs src/main.ts"
   },
   "dependencies": {
     "@powersync/node": "workspace:*",
