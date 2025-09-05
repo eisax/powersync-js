@@ -4,8 +4,8 @@
   "version": "0.0.22",
   "type": "module",
   "scripts": {
-    "dev": "vue-tsc --noEmit --watch & vite dev",
-    "build": "vue-tsc && vite build",
+    "dev": "node init && vue-tsc --noEmit --watch & vite dev",
+    "build": "node init && vue-tsc && vite build",
     "preview": "vite preview",
     "type-check": "vue-tsc --noEmit",
     "test:build": "pnpm build"
