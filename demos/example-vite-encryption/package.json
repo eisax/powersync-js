@@ -4,10 +4,10 @@
   "version": "0.0.1",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
-    "start": "pnpm build && pnpm preview",
+    "start": "node init && pnpm build && pnpm preview",
     "test:build": "pnpm build"
   },
   "dependencies": {
